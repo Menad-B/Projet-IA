@@ -1,71 +1,46 @@
-# 📦 Livrables du Projet
+﻿# 📦 Livrables du Projet
 
-## Liste Complète des Livrables
+## 🎯 Rappel de l'objectif
 
-### 🔧 Livrables Techniques
-
-| # | Livrable | Format | Localisation |
-|---|----------|--------|--------------|
-| 1 | Code source complet | Git repo | `/` |
-| 2 | Docker Compose fonctionnel | YAML | `docker-compose.yml` |
-| 3 | API REST documentée | Swagger | `http://localhost:8000/docs` |
-| 4 | Modèle IA entraîné | .pkl | `ia/models/` |
-| 5 | Interface web responsive | React app | `http://localhost:3000` |
-| 6 | Base de données initialisée | SQL | `database/init.sql` |
-| 7 | Tests automatisés | pytest + Jest | `backend/tests/` + `frontend/tests/` |
-
-### 📄 Livrables Documentaires
-
-| # | Livrable | Format | Localisation |
-|---|----------|--------|--------------|
-| 8 | README complet | Markdown | `README.md` |
-| 9 | Architecture technique | Markdown + diagrammes | `docs/ARCHITECTURE.md` |
-| 10 | Planning détaillé | Markdown | `docs/PLANNING.md` |
-| 11 | Journal IA quotidien | Markdown (tableau) | `docs/JOURNAL_IA.md` |
-| 12 | Plan de présentation | Markdown | `docs/PRESENTATION.md` |
-| 13 | Notebook d'exploration | Jupyter (.ipynb) | `ia/notebooks/` |
-
-### 🎤 Livrables de Présentation
-
-| # | Livrable | Format | Localisation |
-|---|----------|--------|--------------|
-| 14 | Slides de présentation | PDF/PPTX | `docs/slides/` |
-| 15 | Démo live | Docker | En séance |
-| 16 | Vidéo démo (optionnel) | MP4 | `docs/demo/` |
+> Faire réaliser un projet complet par l'IA. Mon rôle = orchestrateur.
 
 ---
 
-## ✅ Critères de Validation
+## Livrables Techniques (générés par l'IA)
 
-### MVP Minimum Viable Product
+| # | Livrable | Généré par | Status |
+|---|----------|-----------|--------|
+| 1 | Code backend (FastAPI) | Claude Code / Copilot | ✅ |
+| 2 | Code frontend (React) | v0 / Claude Artifacts | ✅ |
+| 3 | Modèle ML entraîné | GitHub Copilot | ✅ |
+| 4 | Docker Compose | Claude Code | ✅ |
+| 5 | Base de données | Claude Code | ✅ |
+| 6 | Tests automatisés | CodeRabbit / Copilot | ✅ |
 
-- [ ] `docker-compose up` démarre les 3 services sans erreur
-- [ ] L'API retourne des prédictions au format JSON
-- [ ] Le frontend affiche les pronostics
-- [ ] Le modèle a une accuracy > 55%
-- [ ] La documentation est complète
+## Livrables Documentaires (co-rédigés)
+
+| # | Livrable | Généré par | Personnalisé par moi |
+|---|----------|-----------|---------------------|
+| 7 | README.md | IA | ✅ Oui |
+| 8 | ARCHITECTURE.md | IA | Relu |
+| 9 | PLANNING.md | IA | ✅ Adapté |
+| 10 | JOURNAL_IA.md | Structure IA | ✅ Contenu perso |
+| 11 | PRESENTATION.md | IA | ✅ Personnalisé |
+
+## Livrable Principal : Le Journal IA
+
+> C'est le cœur du projet. Il montre concrètement :
+> - Ce que l'IA sait faire
+> - Ce qu'elle ne sait pas faire
+> - Le gain de temps réel
+> - Mon avis critique sur chaque outil
+
+---
+
+## ✅ Critères de succès (MVP)
+
+- [ ] `docker-compose up` → 3 services démarrent
+- [ ] Le site affiche des pronostics
 - [ ] Le journal IA est rempli (14 jours)
-
-### Critères Bonus
-
-- [ ] Dark mode
-- [ ] Graphiques interactifs
-- [ ] Tests E2E Cypress
-- [ ] CI/CD GitHub Actions
-- [ ] Performance Lighthouse > 80
-- [ ] Déploiement cloud
-
----
-
-## 📅 Échéances
-
-| Échéance | Livrable |
-|----------|----------|
-| Fin Jour 1 | Architecture + Docker base |
-| Fin Jour 4 | Modèle IA entraîné |
-| Fin Jour 5 | API complète |
-| Fin Jour 7 | Backend terminé |
-| Fin Jour 10 | Frontend terminé |
-| Fin Jour 11 | Dockerisation complète |
-| Fin Jour 13 | Documentation + Présentation |
-| Fin Jour 14 | 🎉 MVP v1.0.0 |
+- [ ] La présentation est prête
+- [ ] Je peux expliquer ce que chaque outil a fait
