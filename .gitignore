@@ -1,0 +1,33 @@
+# Pronostics IA - Coupe du Monde 2026
+# Fichiers à ignorer
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.env
+venv/
+.venv/
+
+# Node
+node_modules/
+dist/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Data & Models (trop gros pour Git)
+ia/data/*.csv
+ia/models/*.pkl
+
+# Docker
+postgres_data/
+
+# Logs
+*.log
