@@ -31,7 +31,36 @@ graph TB
     Internet[Sources Web] --> Scraper
 ```
 
-## Composants
+## Outils IA utilisés (Slide 07 - La Boîte à Outils)
+
+### A - Code et agents
+| Outil | Usage dans le projet |
+|-------|---------------------|
+| **GitHub Copilot** | Complétion en ligne + chat - développement backend/frontend |
+| **Claude Code** | Codage agentique - pipeline IA, scripts, Docker |
+| **Cursor** | IDE nativement IA - développement quotidien |
+
+### B - Design → code
+| Outil | Usage dans le projet |
+|-------|---------------------|
+| **v0** | Génération de composants React (cartes, layouts, pages) |
+| **Figma Make** | Maquettes UI transformées en code frontend |
+| **Claude Artifacts** | Prototypage rapide d'UI et de snippets de code |
+
+### C - Revue et qualité
+| Outil | Usage dans le projet |
+|-------|---------------------|
+| **CodeRabbit** | Revue automatique des Pull Requests par IA |
+| **MCP servers** | Connecteurs GitHub pour automatisation CI/CD |
+
+### D - Planifier et documenter
+| Outil | Usage dans le projet |
+|-------|---------------------|
+| **ChatGPT / Claude** | Cadrage, découpage du planning, débogage |
+| **Confluence** | Notes structurées, documentation du parcours |
+| **YouTube & NotebookLM** | Tutoriels vidéo + prise de notes augmentée par IA |
+
+---
 
 ### 1. Frontend (React + Vite)
 

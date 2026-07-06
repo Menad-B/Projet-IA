@@ -19,20 +19,32 @@ Application web complète qui utilise l'Intelligence Artificielle pour prédire 
 └─────────────────────────────────────────────────────────┘
 ```
 
-## 🛠️ Technologies
+## 🛠️ Technologies & Outils
 
+### Stack Technique
 | Composant | Technologie | Justification |
 |-----------|-------------|---------------|
-| Frontend | React + Vite | Rapide, moderne, écosystème riche |
+| Frontend | React + Vite + TailwindCSS | Rapide, moderne, écosystème riche |
 | Backend | FastAPI (Python) | Performant, async, documentation auto |
 | Base de données | PostgreSQL | Robuste, relationnelle, scalable |
 | IA/ML | scikit-learn + pandas | Simple, efficace pour un MVP |
 | Conteneurisation | Docker + Docker Compose | Isolation, reproductibilité |
-| Tests | Jest (front) + pytest (back) | Standards de l'industrie |
-| Documentation | Notion + Jupyter Notebook | Collaboration + exploration données |
-| Prototypage UI | Figma | Design collaboratif |
-| Exploration données | Jupyter Notebook / Colab | Analyse interactive |
-| Visualisation | Tableau (optionnel) | Dashboards avancés |
+
+### 🧰 Boîte à Outils (issue de la slide 07)
+
+| Catégorie | Outil choisi | Usage dans le projet |
+|-----------|--------------|----------------------|
+| **A - Code et agents** | **GitHub Copilot** | Complétion en ligne + chat pour coder le backend/frontend |
+| **A - Code et agents** | **Claude Code** | Codage agentique pour le pipeline IA et Docker |
+| **A - Code et agents** | **Cursor** | IDE nativement IA pour le développement quotidien |
+| **B - Design → code** | **v0** | Génération des composants React UI (pages, cartes) |
+| **B - Design → code** | **Figma Make** | Maquettes UI → code frontend |
+| **B - Design → code** | **Claude Artifacts** | Prototypage rapide d'UI et de snippets |
+| **C - Revue et qualité** | **CodeRabbit** | Revue automatique des pull requests par IA |
+| **C - Revue et qualité** | **MCP servers** | Connecteurs GitHub pour CI/CD et automatisation |
+| **D - Planifier et documenter** | **ChatGPT / Claude** | Cadrage, découpage, débogage, rédaction |
+| **D - Planifier et documenter** | **Confluence** | Notes, docs, parcours d'apprentissage |
+| **D - Planifier et documenter** | **YouTube & NotebookLM** | Tutoriels vidéo + prise de notes IA |
 
 ## 📁 Structure du Projet
 

@@ -7,22 +7,22 @@ Ce journal documente les observations quotidiennes sur l'utilisation de l'IA dan
 
 ## 📊 Tableau de Synthèse
 
-| Jour | Phase | Avantages IA | Inconvénients IA | Note /10 |
-|------|-------|--------------|------------------|----------|
-| J1 | Setup | Aide à structurer le projet rapidement | Besoin de vérifier chaque suggestion | - |
-| J2 | Data | Scraping automatisé efficace | Données parfois incohérentes | - |
-| J3 | Exploration | Analyse rapide de patterns | Risque de sur-interpréter | - |
-| J4 | Modèle | Entraînement rapide avec sklearn | Accuracy limitée sur données sportives | - |
-| J5 | API | Intégration ML/API fluide | Latence du modèle à gérer | - |
-| J6 | Tests | Génération de cas de test | Tests pas toujours pertinents | - |
-| J7 | Bilan S1 | Vision claire du pipeline | Complexité sous-estimée | - |
-| J8 | Frontend | Composants générés rapidement | Personnalisation nécessaire | - |
-| J9 | Pages | UI cohérente | Design générique | - |
-| J10 | UX | Responsive rapide | Accessibilité à vérifier | - |
-| J11 | Docker | Config Docker simplifiée | Debug conteneurs complexe | - |
-| J12 | Tests E2E | Couverture large | Tests fragiles | - |
-| J13 | Docs | Documentation structurée | Peut manquer de contexte humain | - |
-| J14 | Livraison | Delivery accélérée | Revue humaine indispensable | - |
+| Jour | Phase | Outil(s) IA utilisé(s) | Avantages IA | Inconvénients IA | Note /10 |
+|------|-------|------------------------|--------------|------------------|----------|
+| J1 | Setup | GitHub Copilot, Claude Code | Aide à structurer le projet rapidement | Besoin de vérifier chaque suggestion | - |
+| J2 | Data | Claude Code, ChatGPT | Scraping automatisé efficace | Données parfois incohérentes | - |
+| J3 | Exploration | ChatGPT, NotebookLM | Analyse rapide de patterns | Risque de sur-interpréter | - |
+| J4 | Modèle | GitHub Copilot, Claude | Entraînement rapide avec sklearn | Accuracy limitée sur données sportives | - |
+| J5 | API | Cursor, GitHub Copilot | Intégration ML/API fluide | Latence du modèle à gérer | - |
+| J6 | Tests | CodeRabbit, Copilot | Génération de cas de test | Tests pas toujours pertinents | - |
+| J7 | Bilan S1 | Confluence, ChatGPT | Vision claire du pipeline | Complexité sous-estimée | - |
+| J8 | Frontend | v0, Cursor | Composants générés rapidement | Personnalisation nécessaire | - |
+| J9 | Pages | v0, Claude Artifacts | UI cohérente | Design générique | - |
+| J10 | UX | Figma Make, v0 | Responsive rapide | Accessibilité à vérifier | - |
+| J11 | Docker | Claude Code, Copilot | Config Docker simplifiée | Debug conteneurs complexe | - |
+| J12 | Tests E2E | CodeRabbit, MCP servers | Couverture large | Tests fragiles | - |
+| J13 | Docs | Confluence, ChatGPT | Documentation structurée | Peut manquer de contexte humain | - |
+| J14 | Livraison | YouTube, NotebookLM | Delivery accélérée | Revue humaine indispensable | - |
 
 ---
 
